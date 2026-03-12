@@ -1,0 +1,5 @@
+# your original dependencies (opencv-python, mtcnn, keras-facenet, numpy, pandas, etc.)
+flask
+flask-socketio
+eventlet
+ultralytics          # main YOLO library

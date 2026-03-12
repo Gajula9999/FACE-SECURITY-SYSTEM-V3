@@ -1,0 +1,45 @@
+body {
+  background: #111;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container-fluid {
+  padding: 15px;
+}
+
+.card {
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.7);
+  background: #222;
+  border: 1px solid #444;
+}
+
+.card-header {
+  font-size: 1.1rem;
+}
+
+#video {
+  border-radius: 8px;
+  width: 100%;
+  height: auto;
+}
+
+.red-flash {
+  animation: flash 0.6s infinite alternate;
+}
+
+@keyframes flash {
+  from { border-color: #ff4444; box-shadow: 0 0 20px #ff4444; }
+  to   { border-color: #ff0000; box-shadow: 0 0 30px #ff0000; }
+}
+
+.table {
+  color: #eee;
+}
+
+.table th, .table td {
+  border-color: #444;
+}
